@@ -8,6 +8,9 @@ Here we post different notes about research that we make
 
 # VR Implementation
 
+1.  ...
+
 
 # Graphics
 
+1. ...
