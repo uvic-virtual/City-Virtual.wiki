@@ -1,6 +1,4 @@
 
- # Trunk based development
-
 There is a single branch where everyone commits. 
 
 ## PROS
