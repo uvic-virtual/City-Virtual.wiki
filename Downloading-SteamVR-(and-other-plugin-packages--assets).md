@@ -33,9 +33,9 @@ To do so, navigate to the "Asset Store" tab (if the tab is missing, you can find
 
 
 Again, simply search SteamVR, download SteamVR Plugin by Valve Corp and download
-https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(31).png
 
-https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(33).png
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(31).png)
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(33).png)
 
 
 
