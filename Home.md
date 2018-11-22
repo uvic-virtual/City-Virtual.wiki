@@ -9,7 +9,7 @@ Here we post different notes about research that we make
 # VR Implementation
 
 1. [SteamVR Plugin](https://github.com/uvic-virtual/City-Virtual/wiki/SteamVR-Unity-Plugin)
-
+2. [Downloading SteamVR] (https://github.com/uvic-virtual/City-Virtual/wiki/Downloading-SteamVR-(and-other-plugin-packages--assets)
 
 # Graphics
 
