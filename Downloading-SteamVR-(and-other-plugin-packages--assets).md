@@ -1,4 +1,4 @@
-There are two ways that one can download SteamVR and other assets into Unity.
+## There are two ways that one can download SteamVR and other assets into Unity.
 1. Through a browser
 2. Through Unity
 
