@@ -1,6 +1,26 @@
-In order to start using SteamVR it will need to be imported. This process is the same as downloading SteamVR using Unity, except the highlight button will say "import" rather than "download."
+In order to start using SteamVR it will need to be imported. This process is the same as downloading SteamVR using Unity, except the highlight button will say "Import" rather than "Download."
 
 ![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(33).png)
+
+
+After the package prep screen, you will be greeted by a box displaying all of the scripts, plugins, etc. that you're about to import. You'll probably want all of them, so just hit "Import."
+
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(58).png)
+
+
+Importing can take a bit of time...
+
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(59).png)
+
+
+Finally, you'll be asked whether you'd like to use the default setup for SteamVR, and unless you really know what you're doing (in which case you probably wouldn't be reading this in the first place), you're going to want to just "Accept All"
+
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(60).png)
+
+
+:)
+
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Downloading%20and%20Using%20SteamVR/Screenshot%20(61).png)
 
 
 Following the import, you will see two new folders among your other assets, "SteamVR" and "SteamVR Assets."
