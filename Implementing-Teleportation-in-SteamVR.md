@@ -38,7 +38,7 @@ To make our teleport-able surface, we'll start by duplicating our original plane
 
 ![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Teleportation/MakingTeleportPlane.png)
 
-https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Teleportation/NamingTeleportPlane.png
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Teleportation/NamingTeleportPlane.png)
 
 
 ### 6 We'll also need to raise our teleportation surface just a hair above the highest point on our plane so that it doesn't collide with the surface below it. You'll notice if it's not raise, it won't allow you to teleport.
