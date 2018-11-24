@@ -40,3 +40,5 @@ Without this script, objects will simply return to their origin position when th
 
 
 If you'd like to see more examples of different types of interactables and the possibilities that SteamVR offers for them, please check out the sample scene for interaction that comes included with SteamVR.
+
+![](https://github.com/uvic-virtual/City-Virtual/blob/dev/Screenshots%20for%20Wiki/Interacting%20and%20teleportation/InteractionScene.png)
