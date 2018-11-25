@@ -5,6 +5,7 @@ Here we post different notes about research that we make
 # Github
 
 1. [Simple git guide](http://rogerdudler.github.io/git-guide/)
+2. [Git command reference](https://github.com/joshnh/Git-Commands)
 
 # Network
 
