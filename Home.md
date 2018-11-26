@@ -17,6 +17,7 @@ Here we post different notes about research that we make
 2. [Downloading SteamVR](https://github.com/uvic-virtual/City-Virtual/wiki/Downloading-SteamVR-(and-other-plugin-packages--assets))
 3. [Using SteamVR](https://github.com/uvic-virtual/City-Virtual/wiki/Using-SteamVR)
 4. [Implementing Teleportation in SteamVR](https://github.com/uvic-virtual/City-Virtual/wiki/Implementing-Teleportation-in-SteamVR)
+5. [Implementing Interactables in SteamVR] (https://github.com/uvic-virtual/City-Virtual/wiki/Implementing-Interactables-in-SteamVR)
 
 # Graphics
 
